@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f6f2" />
+    <meta
+      name="description"
+      content="This website is currently undergoing final configuration ahead of its official launch. Please check back soon."
+    />
+    <title>Website Temporarily Unavailable</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+        color: #172a35;
+        background: #f5f6f2;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        padding: 32px 20px;
+        overflow: hidden;
+      }
+
+      body::before,
+      body::after {
+        position: fixed;
+        z-index: -1;
+        width: min(58vw, 680px);
+        aspect-ratio: 1;
+        border: 1px solid rgb(33 75 78 / 6%);
+        border-radius: 50%;
+        content: "";
+        pointer-events: none;
+      }
+
+      body::before {
+        top: -34%;
+        right: -18%;
+        box-shadow: 0 0 0 48px rgb(33 75 78 / 2%), 0 0 0 96px rgb(33 75 78 / 2%);
+      }
+
+      body::after {
+        bottom: -52%;
+        left: -24%;
+        width: min(72vw, 840px);
+      }
+
+      main {
+        width: min(100%, 720px);
+        padding: clamp(36px, 8vw, 76px);
+        border: 1px solid rgb(23 42 53 / 8%);
+        border-radius: 24px;
+        background: rgb(255 255 255 / 88%);
+        box-shadow: 0 24px 80px rgb(34 54 54 / 8%);
+        text-align: center;
+        animation: arrive 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+      }
+
+      .mark {
+        display: grid;
+        width: 76px;
+        aspect-ratio: 1;
+        place-items: center;
+        margin: 0 auto 34px;
+        border: 1px solid rgb(45 102 95 / 15%);
+        border-radius: 22px;
+        background: #f0f5f1;
+        color: #326b61;
+      }
+
+      .mark svg {
+        width: 34px;
+        height: 34px;
+        animation: breathe 3s ease-in-out infinite;
+      }
+
+      .eyebrow {
+        margin: 0 0 15px;
+        color: #648078;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        max-width: 570px;
+        margin: 0 auto;
+        font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+        font-size: clamp(2.2rem, 6vw, 3.65rem);
+        font-weight: 600;
+        letter-spacing: -0.055em;
+        line-height: 1.08;
+      }
+
+      .message {
+        max-width: 490px;
+        margin: 24px auto 0;
+        color: #65737a;
+        font-size: clamp(1rem, 2.3vw, 1.125rem);
+        line-height: 1.75;
+      }
+
+      .rule {
+        width: 48px;
+        height: 2px;
+        margin: 36px auto 0;
+        border: 0;
+        background: #9ab8a8;
+      }
+
+      @keyframes arrive {
+        from {
+          opacity: 0;
+          transform: translateY(12px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes breathe {
+        50% {
+          opacity: 0.68;
+          transform: scale(0.96);
+        }
+      }
+
+      @media (max-width: 480px) {
+        body {
+          padding: 20px 16px;
+        }
+
+        main {
+          padding: 40px 24px;
+          border-radius: 20px;
+        }
+
+        .mark {
+          width: 66px;
+          margin-bottom: 28px;
+          border-radius: 19px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M12 3.75v2.5m0 12v2m8.25-8.25h-2.5m-11.5 0h-2.5m14.084-5.834-1.768 1.768m-8.132 8.132-1.768 1.768m11.668 0-1.768-1.768m-8.132-8.132L5.666 6.166M16.25 12a4.25 4.25 0 1 1-8.5 0 4.25 4.25 0 0 1 8.5 0Z"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.5"
+          />
+        </svg>
+      </div>
+      <p class="eyebrow">We’ll be back soon</p>
+      <h1>Website Temporarily Unavailable</h1>
+      <p class="message">
+        This website is currently undergoing final configuration ahead of its official launch. Please check back soon.
+      </p>
+      <hr class="rule" />
+    </main>
+  </body>
+</html>

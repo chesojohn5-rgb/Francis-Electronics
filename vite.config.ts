@@ -3,10 +3,10 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
+  root: "maintenance",
   plugins: [react(), tailwindcss()],
   build: {
-    rollupOptions: {
-      input: ["index.html", "about.html", "services.html", "contact.html"],
-    },
+    outDir: "../dist",
+    emptyOutDir: true,
   },
 });
